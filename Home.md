@@ -1,0 +1,16 @@
+## Welcome to the VE.DirectMQTTCANBUS wiki!
+
+To install the code, download / clone it to your pc, using Arduino IDE compile and flash the code to a ESP32.
+
+Pin 33 of the ESP32 is connected to VE.Direct device, be careful doing this as the ESP32 is a 3.3v logic level device and some Victron devices use 5v logic levels, my Victron Smart Shunt is a 3.3v device and therefore directly connected, be very careful doing this, you may damage the Victron or ESP32 doing it wrong.
+
+Using a MCP2515 connected to the ESP32 you can send the battery data to your inverter, this is good for people who build their own LifePO4 battery packs, it allows multiple BMS's to be used completely independently and the state of charge is tracked by the smart shunt. 
+
+
+### Shopping List:
+Victron Smart Shunt [Link](https://amzn.to/3vMsMdj)
+ESP32: [ESP32 Board](https://amzn.to/3Q9fYpq)
+MCP2515 board used: [MCP2515 Board](https://amzn.to/3p0NemU)
+48v to 5v DC / DC Convertor: [Link](https://amzn.to/3PjDRJT)
+
+Wiring diagram will be done shortly.
