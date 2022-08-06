@@ -9,8 +9,9 @@ Using a MCP2515 connected to the ESP32 you can send the battery data to your inv
 
 ### Shopping List:<br>
 Victron Smart Shunt [Link](https://amzn.to/3vMsMdj)<br>
-ESP32: [ESP32 Board](https://amzn.to/3Q9fYpq)<br>
-MCP2515 board used: [MCP2515 Board](https://amzn.to/3p0NemU)<br>
-48v to 5v DC / DC Convertor: [Link](https://amzn.to/3PjDRJT)<br>
+ESP32: [Link](https://amzn.to/3Q9fYpq)<br>
+MCP2515 board used: [Link](https://amzn.to/3p0NemU)<br>
+48v to 5v DC / DC Convertor: [Link](https://amzn.to/3PjDRJT)<br><br>
 
+Disclaimer: Using these links will allow me to earn a little bit of credit on my amazon account.
 Wiring diagram will be done shortly.
