@@ -1,15 +1,18 @@
 ## Welcome to the VE.DirectMQTTCANBUS wiki!
 
-To install the code, download / clone it to your pc, using Arduino IDE compile and flash the code to a ESP32.<br>
+To install the code, download / clone it to your pc, edit the config.h file and then using Arduino IDE compile and flash the code to a ESP32.<br>
 
-You will need the following Libraries added to your Arduino IDE:
-[Wifi MQTT Lib](https://github.com/plapointe6/EspMQTTClient)
-[Can Bus Lib](https://github.com/coryjfowler/MCP_CAN_lib)
-Preference (EEPROM Lib not used currently)
+You will need the following Libraries added to your Arduino IDE:<br>
+[Wifi MQTT Lib](https://github.com/plapointe6/EspMQTTClient)<br>
+[Can Bus Lib](https://github.com/coryjfowler/MCP_CAN_lib)<br>
+Preference (EEPROM Lib not used currently)<br>
 
 Pin 33 of the ESP32 is connected to VE.Direct device, be careful doing this as the ESP32 is a 3.3v logic level device and some Victron devices use 5v logic levels, my Victron Smart Shunt is a 3.3v device and therefore directly connected, be very careful doing this, you may damage the Victron or ESP32 doing it wrong.<br>
 
 Using a MCP2515 connected to the ESP32 you can send the battery data to your inverter, this is good for people who build their own LifePO4 battery packs, it allows multiple BMS's to be used completely independently and the state of charge is tracked by the smart shunt. <br>
+
+CAN Bus:
+CAN uses normal network/ethernet cable, pin 4 is CAN High, pin 5 CAN Low, I used a RJ45 patch panel connector and wired some Cat 5 from the MCP2515 using Blue (Can High) and Blue Stripe (Can Low) as this is a pair used in a normal network cable.
 
 ### Shopping List:<br>
 Victron Smart Shunt [Link](https://amzn.to/3vMsMdj)<br>
