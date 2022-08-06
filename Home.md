@@ -18,50 +18,7 @@ MCP2515 board used: [Link](https://amzn.to/3p0NemU)<br>
 48v to 5v DC / DC Convertor: [Link](https://amzn.to/3PjDRJT) this is for the ESP32 to run from the batteries rather than a mains adapter<br><br>
 
 ### Home Assistant
-Past the following YAML in to your configuration and reload manual MQTT entries
-
-`
-switch:
-  - platform: mqtt # Again, it's an MQTT device
-    name: "PylonTech Protocol" # Choose an easy-to-recognize name
-    unique_id: "PylontechProtocol"
-    state_topic: "SMARTBMS/Param/EnablePYLONTECH" # Topic to read the current state
-    command_topic: "SMARTBMS/set/EnablePYLONTECH" # Topic to publish commands
-    qos: 1
-    payload_on: "ON" # or "on", depending on your MQTT device
-    payload_off: "OFF" # or "off", depending on your MQTT device
-    retain: true # or false if you want to wait for changes
-
-  - platform: mqtt # Again, it's an MQTT device
-    name: "Force Charge" # Choose an easy-to-recognize name
-    unique_id: "ForceCharge"
-    state_topic: "SMARTBMS/Param/ForceCharge" # Topic to read the current state
-    command_topic: "SMARTBMS/set/ForceCharge" # Topic to publish commands
-    qos: 1
-    payload_on: "ON" # or "on", depending on your MQTT device
-    payload_off: "OFF" # or "off", depending on your MQTT device
-    retain: true # or false if you want to wait for changes
-
-  - platform: mqtt # Again, it's an MQTT device
-    name: "Discharge Enable" # Choose an easy-to-recognize name
-    unique_id: "DischargeEnable"
-    state_topic: "SMARTBMS/Param/DischargeEnable" # Topic to read the current state
-    command_topic: "SMARTBMS/set/DischargeEnable" # Topic to publish commands
-    qos: 1
-    payload_on: "ON" # or "on", depending on your MQTT device
-    payload_off: "OFF" # or "off", depending on your MQTT device
-    retain: true # or false if you want to wait for changes
-
-  - platform: mqtt # Again, it's an MQTT device
-    name: "Charge Enable" # Choose an easy-to-recognize name
-    unique_id: "ChargeEnable"
-    state_topic: "SMARTBMS/Param/ChargeEnable" # Topic to read the current state
-    command_topic: "SMARTBMS/set/ChargeEnable" # Topic to publish commands
-    qos: 1
-    payload_on: "ON" # or "on", depending on your MQTT device
-    payload_off: "OFF" # or "off", depending on your MQTT device
-    retain: true # or false if you want to wait for changes
-`
+Past the YAML code in the Home Assistant file in to your configuration and reload manual MQTT entries
 
 Disclaimer: Using these links will allow me to earn a little bit of credit on my amazon account.
 Wiring diagram will be done shortly.
