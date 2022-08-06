@@ -20,6 +20,7 @@ MCP2515 board used: [Link](https://amzn.to/3p0NemU)<br>
 ### Home Assistant
 Past the following YAML in to your configuration and reload manual MQTT entries
 
+`
 switch:
   - platform: mqtt # Again, it's an MQTT device
     name: "PylonTech Protocol" # Choose an easy-to-recognize name
@@ -60,7 +61,7 @@ switch:
     payload_on: "ON" # or "on", depending on your MQTT device
     payload_off: "OFF" # or "off", depending on your MQTT device
     retain: true # or false if you want to wait for changes
-
+`
 
 Disclaimer: Using these links will allow me to earn a little bit of credit on my amazon account.
 Wiring diagram will be done shortly.
