@@ -7,7 +7,11 @@ You will need the following Libraries added to your Arduino IDE:<br>
 [Can Bus Lib](https://github.com/coryjfowler/MCP_CAN_lib)<br>
 Preference (EEPROM Lib not used currently)<br>
 
-Pin 33 of the ESP32 is connected to VE.Direct device, be careful doing this as the ESP32 is a 3.3v logic level device and some Victron devices use 5v logic levels, my Victron Smart Shunt is a 3.3v device and therefore directly connected, be very careful doing this, you may damage the Victron or ESP32 doing it wrong.<br>
+Pin 33 of the ESP32 is connected to VE.Direct device, be careful doing this as the ESP32 is a 3.3v logic level device and some Victron devices use 5v logic levels, you may need to start with a resistor divider to lower the voltage, but if you see bad data in the serial monitor then this might be a sign of the victron being a 3.3v and therefore the ESP32 is not getting the proper logic level, in this case take out the resistors and go direct.<br>
+
+My Victron Smart Shunt is a 3.3v device and therefore directly connected, be very careful doing this, you may damage the Victron or ESP32 doing it wrong.<br>
+
+There is plenty of debug entries that are sent to the serial port, enable debugging level in the IDE and reflash to enable it to transmit the data.<br>
 
 Using a MCP2515 connected to the ESP32 you can send the battery data to your inverter, this is good for people who build their own LifePO4 battery packs, it allows multiple BMS's to be used completely independently and the state of charge is tracked by the smart shunt. <br>
 
