@@ -1,11 +1,12 @@
 ## Welcome to the VE.DirectMQTTCANBUS wiki!
 
-To install the code, download / clone it to your pc, edit the config.h file and then using Arduino IDE compile and flash the code to a ESP32.<br>
+To install the code, download Visual Code from Microsoft, install it and under extensions install PlatformIO and Github extensions.<br>
 
-You will need the following Libraries added to your Arduino IDE:<br>
-[Wifi MQTT Lib](https://github.com/plapointe6/EspMQTTClient)<br>
-[Can Bus Lib](https://github.com/coryjfowler/MCP_CAN_lib)<br>
-Preference (EEPROM Lib not used currently)<br>
+From the github extension, you can clone a online project, enter https://github.com/sijones/VE.DirectMQTTCANBUS.git and it will clone this repository to your PC.<br>
+
+Edit the config.h file and then compile and flash the code to a ESP32 using the upload icon within Visual Code, you may need to change the COM port within the Platformio project file.<br>
+
+All Libraries are automatically downloaded and added for the project. 
 
 Pin 33 of the ESP32 is connected to VE.Direct device, be careful doing this as the ESP32 is a 3.3v logic level device and some Victron devices use 5v logic levels, you may need to start with a resistor divider to lower the voltage, but if you see bad data in the serial monitor then this might be a sign of the victron being a 3.3v and therefore the ESP32 is not getting the proper logic level, in this case take out the resistors and go direct.<br>
 
