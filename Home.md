@@ -22,8 +22,7 @@ CAN uses normal network/ethernet cable, pin 4 is CAN High, pin 5 CAN Low, I used
 ### Shopping List:<br>
 Victron Smart Shunt [Link](https://amzn.to/3vMsMdj)<br>
 ESP32: [Link](https://amzn.to/3Q9fYpq)<br>
-MCP2515 board used: [Link](https://amzn.to/3p0NemU)<br>
-48v to 5v DC / DC Convertor: [Link](https://amzn.to/3PjDRJT) this is for the ESP32 to run from the batteries rather than a mains adapter<br><br>
+MCP2515 board used: [Link](https://amzn.to/3p0NemU)<br><br>
 
 ### Home Assistant
 Past the YAML code in the Home Assistant file in to your configuration and reload manual MQTT entries
